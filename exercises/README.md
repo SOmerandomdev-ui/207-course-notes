@@ -1,4 +1,5 @@
-# Exercises
+cd exercises
+mvn clean test# Exercises
 
 Short, hands-on exercises that accompany the course notes. Complete them on
 **your own fork** of this repository (see [QUICKSTART.md](../QUICKSTART.md#1-fork-and-clone-the-repository))
