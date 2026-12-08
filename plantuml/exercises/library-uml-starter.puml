@@ -27,7 +27,7 @@ abstract class Item {
   + getCatalogueNumber() : String
 }
 
-abstract class ReferenceItem {}
+interface ReferenceItem {}
 
 interface Borrowable {
   + getLoanPeriod() : int
@@ -51,9 +51,6 @@ abstract class Human {
 class Member {}
 class Librarian {}
 
-class Hold {
-  - datePlaced : String
-}
 
 Item <|-- ReferenceItem
 Item <|-- Book
@@ -65,6 +62,6 @@ Human <|-- Member
 Human <|-- Librarian
 
 Member -- Hold
-Hold -- Borrowable
+
 
 @enduml
