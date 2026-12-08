@@ -24,7 +24,6 @@ interface Chargeable {
 
 abstract class Vehicle {
   # model : int
-  + drive() : void
 }
 
 class Car {
