@@ -27,9 +27,11 @@ abstract class Vehicle {
 }
 
 class Car {
+# model : int
 }
 
 class ElectricCar {
+# model : int
   + charge() : void
 }
 
