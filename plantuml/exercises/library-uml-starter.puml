@@ -61,7 +61,7 @@ Borrowable <|.. DVD
 Human <|-- Member
 Human <|-- Librarian
 
-Member -- Hold
+
 
 
 @enduml
